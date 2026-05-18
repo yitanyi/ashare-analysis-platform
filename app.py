@@ -11,16 +11,15 @@ from callbacks import register_callbacks
 
 
 def load_background_image(blur_radius=5):
-  
     try:
-        if platform.system() == "Windows":
-            desktop_path = os.path.join(os.path.expanduser("~"), "Desktop")
-        else:
-            desktop_path = os.path.join(os.path.expanduser("~"), "Desktop")
-        image_path = os.path.join(desktop_path, "1(1)(1).png")
+        # 获取当前文件所在目录
+        current_dir = os.path.dirname(os.path.abspath(__file__))
+        image_path = os.path.join(current_dir, "1(1)(1).png")   # 图片与 app.py 同目录
+        
         if not os.path.exists(image_path):
             print(f"背景图片未找到: {image_path}")
             return None
+            
         with Image.open(image_path) as img:
             blurred_img = img.filter(ImageFilter.GaussianBlur(radius=int(blur_radius)))
             img_byte_arr = BytesIO()
