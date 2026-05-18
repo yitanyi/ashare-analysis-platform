@@ -1,0 +1,11 @@
+dash==3.2.0
+dash-bootstrap-components==2.0.4
+plotly==6.3.0
+pandas==2.3.2
+numpy==2.2.6
+scipy==1.16.1
+statsmodels==0.14.5
+akshare==1.18.61
+openai==2.24.0
+scikit-learn==1.7.2
+Pillow==11.3.0
