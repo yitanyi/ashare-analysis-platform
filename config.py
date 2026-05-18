@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY")
 if not DEEPSEEK_API_KEY:
     raise ValueError("DEEPSEEK_API_KEY environment variable not set")
-DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1"  # DeepSeek官方API地址
+DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1"  
 
 CUSTOM_CSS = {
     'background': "linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%)",
